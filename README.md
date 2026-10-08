@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ramazan</h1>
-<h3 align="center">Information Systems student at KBTU, aspiring Backend Software Engineer</h3>
+<h3 align="center">Information Systems student at KBTU, Aspiring Software Engineer | Backend & iOS Development
+</h3>
 
 - 🎓 Studying **Information Systems** at **KBTU**
 - 💻 Interested in **Backend Software Engineering**
