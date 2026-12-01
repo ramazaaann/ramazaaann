@@ -6,7 +6,7 @@
 - 💻 Interested in **Backend Software Engineering**
 - 🧠 Solving **Competitive Programming** problems, mostly in **C++**
 - 📚 Currently learning **Data Structures & Algorithms** and **SQL / Databases**
-- 🌱 Always working on small projects to practice what I learn
+- 🌱 Always working on  projects to practice what I learn
 
 ---
 
